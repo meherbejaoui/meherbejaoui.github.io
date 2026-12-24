@@ -8,7 +8,7 @@ tags:
   - governance
   - tunisia
 image:
-  alt_text: "An old office with a row of coat hooks, only one jacket still hanging and pale marks where others hung, a brass desk bell and returned keys on the desk, and a blue door open onto a sunlit street"
+  alt_text: "An old office with a row of coat hooks, only one jacket still hanging and faint marks where others hung, a brass bell, returned keys and tied files on the desk, and a blue door open onto a sunlit street"
 ---
 
 Inside an institution that is visibly declining, why does decision-making stall, and can the spiral of exit and silence be interrupted before it removes the capacity needed to fix it? Institutions is three interactive pieces built around that question, which comes out of roughly eight years in Tunisian public administration.
