@@ -4,7 +4,7 @@ summary: Seven standalone projects that live outside this site, including decisi
   interactive research on institutions, a text analysis tool, a power-outage map for
   Tunisia, a trilingual poetry reader, and two daily puzzles
 date: 2026-08-21
-lastmod: 2026-10-11
+lastmod: 2026-12-24
 authors:
   - me
 tags:
@@ -34,11 +34,11 @@ Neither game has a right answer.
 
 ## Institutions: why capable people leave, or fall silent
 
-![The Decline Spiral simulation paused at round 60: sliders for decline pressure, responsiveness to voice, outside options and starting trust beside a grid of 100 agents, 26 of whom have exited](institutions-decline-spiral.webp "The Decline Spiral after 60 rounds on its default settings. Gray dots are people who have left.")
+![The Decline Spiral simulation paused at round 60: sliders for decline pressure, responsiveness to voice, outside options, who gets them and starting trust beside a grid of 100 agents, 48 of whom have exited](institutions-decline-spiral.webp "The Decline Spiral after 60 rounds on its default settings. Gray dots are people who have left, and larger dots are more skilled people.")
 
 Institutions is three interactive pieces built around one question. Inside an institution that is visibly declining, why does decision-making stall, and can the spiral of exit and silence be interrupted before it removes the capacity needed to fix it? The question comes out of roughly eight years in Tunisian public administration, five of them overseeing state-owned enterprises and public establishments from the Presidency of the Government.
 
-- **The Decline Spiral** is an agent-based simulation. A hundred people each hold a depletable account of trust. As it drains, those with the best outside options leave first, and each departure removes capacity the institution needed to correct course. Four sliders set the decline pressure, how far voice is heard, how many people have somewhere else to go, and the starting level of trust.
+- **The Decline Spiral** is an agent-based simulation. A hundred people each hold a depletable account of trust. As it drains, those with somewhere else to go leave, and each departure removes capacity the institution needed to correct course, more of it when the person is more skilled. Five sliders set the decline pressure, how far voice is heard, how many people have an outside option, whether those are the most or the least skilled, and the starting level of trust.
 - **The In-Tray** is a playable desk. Dossiers arrive and you approve, refuse, or ask for further documents. The payoffs are hidden, and they reward deferral. At the end, your own choices are drawn as a deferral-chain timeline and a time-to-clearance chart.
 - **The reading map** sets out five established explanations for why institutions fail to decide: non-decision-making, blame avoidance, implementation deficit, individual decision avoidance, and exit, voice, and loyalty.
 
