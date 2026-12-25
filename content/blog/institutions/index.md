@@ -28,7 +28,7 @@ A hundred people each hold a depletable account of trust. You decide how fast it
 
 {{< button url="https://www.meherbejaoui.com/institutions/simulation/" new_tab="true" >}}Open the simulation full screen{{< /button >}}
 
-Run it once with the starting settings, where the most skilled people have the outside options. The institution usually spirals at around round 53. Then move "Who gets outside options" all the way to the left, press Reset, and run it again. About as many people leave, but they are now the least skilled. The institution still loses capacity, yet it no longer spirals.
+Run it once with the starting settings, where the most skilled people have the outside options. The institution usually spirals at around round 48. Then move "Who gets outside options" all the way to the left, press Reset, and run it again. About as many people leave, but they are now the least skilled. The institution still loses capacity, yet it no longer spirals.
 
 ## The other two pieces
 
